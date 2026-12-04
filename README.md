@@ -10,9 +10,9 @@ _**Get RID of distractions**_
 
 **[Install RID for Firefox](https://addons.mozilla.org/en-US/firefox/addon/remove-internet-distraction/)** 
 
-Remove Internet Distraction (RID) is a free, open-source productivity extension designed to help you reduce online distractions, track your browsing habits, and take control of your time online.
+Remove Internet Distraction (RID) is a free, open-source extension that helps you stay focused and reduce online distractions.
 
-Customize YouTube, Instagram, and Reddit by hiding distracting elements such as Shorts, recommendations, and other unnecessary content. Track website usage, set daily time limits, and schedule website blocking to stay focused.
+Filter distracting content on YouTube, Instagram, and Reddit, track website usage, set daily limits, and schedule website blocking.
 
 Additional features include:
 
