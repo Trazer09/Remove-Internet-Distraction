@@ -23,13 +23,6 @@ Additional features include:
 - Local storage of browsing statistics and extension settings. No remote analytics tracking.
 
 
-## Feedback and Contributions
-
-Found a bug or have an idea for a new feature? Contributions and feedback are welcome!
-
-- **[Report a Bug or Request a Feature](https://github.com/Trazer09/Remove-Internet-Distraction/issues)**
-
-
 ---
 
 **10 out of 10 doctors recommend starring this repo if you find it helpful :) ⭐**
