@@ -10,21 +10,18 @@ _**Get RID of distractions**_
 
 **[Install RID for Firefox](https://addons.mozilla.org/en-US/firefox/addon/remove-internet-distraction/)** 
 
-Remove Internet Distraction is a free, open-source browser extension designed to help you reduce online distractions, track your browsing habits, and manage your time online.
+Remove Internet Distraction (RID) is a free, open-source productivity extension designed to help you reduce online distractions, track your browsing habits, and take control of your time online.
 
-Customize YouTube, Instagram, and Reddit, track website usage, and block distracting websites when you need to focus.
+Customize YouTube, Instagram, and Reddit by hiding distracting elements such as Shorts, recommendations, and other unnecessary content. Track website usage, set daily time limits, and schedule website blocking to stay focused.
 
-## Features
+Additional features include:
 
-- **Distraction Filtering:** Hide YouTube Shorts, recommendations, and other distracting elements on YouTube, Instagram, and Reddit.
-- **Website Time Tracking:** Track time spent on websites, view daily activity, and identify your most-used websites.
-- **Scheduled Blocking:** Block websites on specific days and during selected time periods.
-- **Daily Time Limits:** Restrict access to websites after reaching a specified usage limit.
-- **Whitelist:** Exclude selected websites from blocking rules.
-- **Flexible Rules:** Configure blocking rules using domain patterns, wildcards, and supported URL-matching options.
-- **Custom Controls:** Enable or disable individual filters to suit your preferences.
-- **Dashboard:** Manage activity statistics, blocking rules, time limits, whitelist entries, and settings in one place.
-- **Privacy:** Browsing statistics and extension settings are stored locally in your browser. Tracking data is not sent to a remote analytics server.
+- Distraction filtering on YouTube, Instagram, and Reddit.
+- Website time tracking and daily activity statistics.
+- Scheduled website blocking on selected days and time periods.
+- A central dashboard to manage statistics, filters, and blocking rules.
+- Local storage of browsing statistics and extension settings. No remote analytics tracking.
+
 
 ## Feedback and Contributions
 
